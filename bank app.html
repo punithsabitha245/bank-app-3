@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank App</title>
+  <!-- My CSS -->
+  <link rel="stylesheet" href="bnk.css" />
+  <meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Bootstrap CSS -->
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+
+<!-- My CSS -->
+
+<link rel="stylesheet" href="bnk.css" />
+
+<!-- Font Awesome -->
+
+<script src="https://kit.fontawesome.com/996973c893.js"></script>
+
+<!-- Google Fonts -->
+
+<link
+
+href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Roboto+Slab:wght@200;400;600;900&display=swap"
+
+rel="stylesheet" />
+
+<title>Portfolio</title>
+
+
+</head>
+<body>
+  <div id="container">
+    <h1>Bank App</h1>
+    <label for="amount">Enter Amount</label>
+    <input type="number" id="amount" placeholder="Amount">
+    <button onclick="transaction('credit')">Credit</button>
+    <button onclick="transaction('debit')">Debit</button>
+    <p>Your Account Balance: Rs. <span id="balance">0</span></p>
+  </div>
+
+  <script>
+    let balance = 0;
+
+    function transaction(type) {
+      const amount = parseFloat(document.getElementById('amount').value);
+      if (isNaN(amount) || amount <= 0) {
+        alert('Enter a valid amount');
+        return;
+      }
+
+      balance = type === 'credit' ? balance + amount : balance - amount;
+      if (balance < 0) alert('Insufficient balance!');
+      document.getElementById('balance').textContent = balance.toFixed(2);
+      document.getElementById('amount').value = '';
+    }
+  </script>
+  <!DOCTYPE html>
+
+
+
+
+<body>
+  <body>
+  <div id="projects" class="container mt-5 pt-5">
+    <h1 class="text-warning mb-3 pb-2">My Projects</h1>
+    <div class="row">
+      <div class="col-4 mb-5">
+        <div class="card" style="width:300px;">
+          <img src="phone.jpeg" class="card-img-top" style="height:150px;" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">Banking app</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up
+              the bulk of the card's content.
+            </p>
+            <a href="#" class="btn btn-warning">See Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <body>
+  <div id="projects" class="container mt-5 pt-5">
+    <h1 class="text-warning mb-3 pb-2">My Projects</h1>
+    <div class="row">
+      <div class="col-4 mb-5">
+        <div class="card" style="width:300px;">
+          <img src="atm.jpg" class="card-img-top" style="height:150px;" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">ATM</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up
+              the bulk of the card's content.
+            </p>
+            <a href="#" class="btn btn-warning">See Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <body>
+  <div id="projects" class="container mt-5 pt-5">
+    <h1 class="text-warning mb-3 pb-2">My Projects</h1>
+    <div class="row">
+      <div class="col-4 mb-5">
+        <div class="card" style="width:300px;">
+          <img src="bank.png" class="card-img-top" style="height:150px;" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">bank</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up
+              the bulk of the card's content.
+            </p>
+            <a href="#" class="btn btn-warning">See Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <body>
+  <div id="projects" class="container mt-5 pt-5">
+    <h1 class="text-warning mb-3 pb-2">My Projects</h1>
+    <div class="row">
+      <div class="col-4 mb-5">
+        <div class="card" style="width:300px;">
+          <img src="debcre.webp" class="card-img-top" style="height:150px;" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">debit and credit</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up
+              the bulk of the card's content.
+            </p>
+            <a href="#" class="btn btn-warning">See Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</body>
+
+</body>
+
+</body>
+
+</body>
+</html>
